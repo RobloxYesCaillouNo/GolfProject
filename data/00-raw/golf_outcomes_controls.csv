@@ -1,180 +1,370 @@
-PLAYER_ID,PLAYER,MONEY,ADJ_SCORING_AVG,TOTAL ROUNDS,SG_APPROACH_AVG,PUTTING_SG,TEE_TO_GREEN
-22405,Justin Rose,8857976,70.614,58,0.25,7.627,-3.505
-23108,Matt Kuchar,1310380,70.611,68,0.098,21.104,5.256
-23320,Ryan Palmer,159928,73.155,56,-1.417,-36.572,-65.28
-24024,Zach Johnson,918478,71.095,49,0.009,17.405,-15.848
-24502,Adam Scott,1803164,70.82,66,0.17,-5.825,31.831
-25493,Nick Taylor,5431209,70.459,82,0.427,9.24,37.837
-25900,Lucas Glover,4397743,70.576,75,0.458,-21.139,49.605
-27064,Jhonattan Vegas,2795198,71.103,71,0.123,-17.682,17.664
-27129,Luke List,634020,71.647,74,-0.372,-9.778,-8.679
-27139,David Skinns,783457,71.382,75,0.291,-12.783,2.196
-27644,Brian Harman,5547660,70.734,89,0.069,3.073,14.711
-27649,Brandt Snedeker,1192940,70.914,70,-0.027,29.727,-15.884
-27770,Camilo Villegas,733788,71.659,71,-0.019,4.739,-40.595
-28089,Jason Day,3740375,70.48,62,-0.113,9.056,14.851
-28237,Rory McIlroy,16992418,69.083,58,0.157,29.844,47.301
-28252,Seamus Power,1318706,70.893,82,0.107,-13.858,16.813
-28775,Nate Lashley,559402,71.189,53,0.147,-5.917,-0.009
-29535,Brice Garnett,631678,71.223,68,-0.27,11.073,-15.246
-29725,Tony Finau,2551493,71.35,71,-0.135,-7.28,-1.331
-29936,Ryan Fox,3981947,70.364,70,0.303,12.371,17.706
-30163,Henrik Norlander,1015479,71.139,85,0.667,-16.336,10.737
-30911,Tommy Fleetwood,18496238,69.357,74,0.711,26.693,80.841
-30926,Chris Kirk,2964600,70.891,78,0.388,-21.405,44.794
-31323,Gary Woodland,2044795,70.594,76,0.364,16.515,13.154
-31646,Emiliano Grillo,2315983,70.51,93,0.303,22.603,17.819
-32070,Rafael Campos,216757,72.595,79,-0.528,-5.318,-80.103
-32102,Rickie Fowler,3441954,70.475,77,0.042,6.005,19.155
-32757,Patton Kizzire,317724,71.557,66,-0.122,-14.732,-3.297
-32839,Hideki Matsuyama,6650152,70.214,86,0.483,-2.485,57.588
-33141,Keegan Bradley,8702812,70.195,80,0.278,-4.064,75.666
-33199,Matteo Manassero,617348,71.107,52,0.274,0.479,-3.8
-33204,Shane Lowry,7082794,70.312,70,0.765,-7.513,54.408
-33399,Adam Hadwin,1079946,71.639,87,-0.455,3.89,-49.737
-33413,Ben Martin,335350,70.969,53,0.007,1.366,-5.895
-33448,Justin Thomas,10896155,70.187,80,0.325,23.772,46.318
-33597,Harry Higgs,908846,71.615,82,-0.177,0.107,-33.09
-33653,Thomas Detry,3651876,70.869,82,-0.164,9.43,-5.507
-33948,Byeong Hun An,2652079,71.168,92,-0.318,-32.725,20.416
-33968,Thorbjørn Olesen,1438925,70.134,78,0.209,23.593,30.141
-34021,Bud Cauley,3321090,70.349,74,0.377,7.645,34.311
-34046,Jordan Spieth,3159660,70.118,68,0.23,9.133,44.819
-34076,Joel Dahmen,1231952,71.09,75,0.163,-14.209,14.404
-34098,Russell Henley,14707570,69.757,72,0.577,14.526,72.39
-34099,Harris English,8840132,70.143,88,-0.07,31.774,14.699
-34255,Joseph Bramlett,489712,70.995,46,0.281,-28.718,31.881
-34256,Andrew Putnam,1371617,70.756,82,0.287,27.21,3.866
-34466,Peter Malnati,282493,72.082,63,-0.64,2.022,-61.308
-34587,Chan Kim,1007294,71.008,81,0.269,-18.53,12.937
-35310,Lanto Griffin,1037926,71.178,71,0.153,5.508,-3.381
-35450,Patrick Cantlay,9441931,70.354,74,0.564,10.245,59.489
-35461,Beau Hossler,1533612,71.047,94,-0.412,21.049,-21.77
-35506,Mackenzie Hughes,2497976,71.039,88,-0.171,5.786,-5.259
-35532,Tom Hoge,4201600,71.595,92,0.311,-9.669,-24.351
-35658,Kris Ventura,1180201,70.784,84,-0.036,19.425,-4.052
-35706,Niklas Norgaard,543656,70.861,58,-0.177,7.045,-1.162
-36326,David Lipsky,1411093,71.525,82,0.266,-19.395,5.941
-36699,Patrick Rodgers,2793088,70.776,98,-0.129,3.363,8.39
-36799,Stephan Jaeger,2684801,71.059,89,0.22,19.847,9.677
-36801,Mark Hubbard,1763551,70.816,96,0.091,14.073,1.171
-36824,Paul Peterson,848337,71.129,64,0.011,14.433,-20.888
-36884,Ben Kohles,658427,70.994,84,0.656,-34.391,52.072
-37275,Sam Ryder,1314035,70.755,88,0.041,47.566,-18.948
-37378,Min Woo Lee,3301286,71.058,66,-0.43,9.012,-4.221
-37455,Si Woo Kim,4184686,70.379,99,0.425,-32.673,99.477
-38991,Alejandro Tosti,1010144,71.143,52,-0.162,-24.933,15.336
-39324,J.J. Spaun,13278222,69.83,91,0.738,8.58,79.424
-39327,Ben Silverman,766836,71.186,73,-0.457,12.314,-26.421
-39335,Kevin Roy,1734139,70.596,87,0.032,12.298,21.909
-39546,Keith Mitchell,2014835,70.388,84,0.172,-0.814,35.368
-39859,Cristobal Del Solar,250132,72.367,67,-0.458,5.674,-70.99
-39971,Sungjae Im,5082896,70.81,97,-0.984,7.747,-11.523
-39975,Michael Kim,4105211,70.435,96,0.368,-0.23,46.944
-39977,Max Homa,1636827,71.545,73,-0.285,4.737,-24.442
-39997,Corey Conners,8167903,70.26,81,0.315,9.728,40.143
-40006,Erik van Rooyen,2142196,71.403,68,0.017,-24.481,10.799
-40026,Daniel Berger,4115448,70.4,79,0.456,-10.1,45.41
-40058,Zac Blair,663124,70.814,61,0.537,-5.999,10.022
-40098,Matt Fitzpatrick,3831413,70.382,74,0.123,21.51,21.189
-40115,Adam Svensson,487188,71.273,79,0.238,-36.448,15.147
-40162,Justin Lower,1299525,71.418,80,-0.032,-5.607,-25.515
-40250,Taylor Pendrith,3978452,70.39,82,0.128,2.18,48.912
-45157,Cam Davis,2093245,71.745,64,-0.197,-0.574,-40.136
-45242,Kevin Yu,2536810,70.463,93,0.31,1.026,60.873
-45522,Christiaan Bezuidenhout,2434490,70.724,89,-0.014,35.271,-6.197
-45523,Thriston Lawrence,728082,71.611,52,-0.099,-12.806,0.638
-46046,Scottie Scheffler,27659550,68.131,80,1.291,27.512,169.995
-46340,Alex Smalley,2337573,70.294,86,0.083,2.996,43.022
-46414,Aaron Rai,3274601,70.234,72,0.476,-8.426,59.324
-46442,Maverick McNealy,8322575,70.264,94,0.28,29.746,33.148
-46443,Brian Campbell,3370767,71.392,68,-0.028,12.678,-49.831
-46601,Trey Mullinax,615755,71.238,70,0.06,2.121,-6.258
-46646,Antoine Rozner,710529,71.291,75,0.462,-18.1,11.813
-46717,Viktor Hovland,5824239,70.229,65,0.945,-3.97,52.07
-47056,Rikuya Hoshino,363756,71.402,52,-0.281,-0.124,-9.717
-47347,Adam Schenk,2016294,71.239,77,-0.088,-3.29,-11.58
-47420,Jake Knapp,3012401,70.6,77,0.003,33.72,11.909
-47504,Sam Burns,6801982,70.184,94,-0.118,82.585,1.151
-47591,Eric Cole,2369702,71.069,107,0.189,20.637,-13.843
-47917,Takumi Kanaya,1463762,70.648,81,-0.401,18.332,3.41
-47983,Chad Ramey,1490602,70.973,83,-0.107,12.397,-11.862
-47988,Nick Hardy,432097,71.372,63,0.086,-8.081,-0.956
-47993,Denny McCarthy,3871251,70.465,88,0.202,55.018,-6.638
-47995,Davis Riley,2496448,71.651,86,-0.458,10.262,-42.47
-48081,Xander Schauffele,4839866,70.112,64,0.578,-9.549,33.148
-48117,Kurt Kitayama,3476376,70.194,74,0.389,-17.992,73.313
-48153,Matthieu Pavon,634425,72.139,82,-0.479,3.72,-72.098
-48867,Matti Schmid,2303222,70.649,88,0.059,18.553,-7.727
-48887,Matt Wallace,1570460,70.418,79,0.093,1.964,22.727
-49453,Trevor Cone,544059,71.307,69,-0.149,-18.613,-0.219
-49590,Frankie Capan III,1108327,72.112,69,-0.672,27.805,-108.095
-49771,J.T. Poston,3233502,70.605,92,0.076,3.353,34.996
-49947,Taylor Moore,1424004,71.023,82,-0.207,-8.446,17.724
-49960,Sepp Straka,10650894,70.047,76,0.677,16.112,56.793
-50474,Tim Widing,80950,72.153,46,-0.384,-9.044,-27.117
-50484,Hayden Springer,1031846,70.91,72,-0.281,19.336,-13.549
-50525,Collin Morikawa,7915347,70.313,76,0.765,-20.684,79.526
-50582,Jeremy Paul,823634,71.001,74,-0.182,1.262,-15.402
-51287,Ryo Hisatsune,1835136,71.053,92,0.151,-15.588,33.064
-51349,Nico Echavarria,2891343,70.654,89,0.081,45.273,-20.139
-51634,Sahith Theegala,977539,71.634,75,-0.134,-10.603,-18.042
-51690,Taylor Dickson,463642,72.467,67,-0.62,-19.723,-51.06
-51696,Rico Hoey,2536072,70.396,100,0.667,-73.683,98.89
-51766,Wyndham Clark,2883112,70.918,82,-0.284,9.348,6.859
-51890,Greyson Sigg,777250,71.046,77,0.392,-27.707,31.229
-51894,Vince Whaley,1869447,70.485,100,-0.054,19.832,10.981
-51950,Max McGreevy,2522721,70.692,90,0.072,-5.46,25.567
-51977,Max Greyserman,3798185,70.847,93,-0.03,19.923,2.543
-51997,Andrew Novak,7788219,70.699,89,-0.036,16.322,13.089
-52144,Braden Thornberry,301674,72.101,61,-0.879,17.471,-64.996
-52215,Robert MacIntyre,8467191,69.9,84,0.312,19.573,50.194
-52370,Mason Andersen,213335,72.05,65,-0.824,-0.797,-53.827
-52375,Doug Ghim,1190108,70.877,86,0.531,-59.811,71.383
-52453,Nicolai Højgaard,1897477,70.178,52,0.6,7.992,22.024
-52513,Carson Young,1060007,71.185,78,0.072,-7.193,-4.555
-52666,Sami Valimaki,3388761,70.56,85,0.516,37.799,3.964
-52686,Rasmus Højgaard,2103443,70.696,66,-0.098,-2.583,3.411
-52955,Ludvig Åberg,8276973,70.281,69,0.037,3.069,27.268
-54304,Karl Vilips,1479028,71.323,62,0.042,-21.793,-20.928
-54421,Garrick Higgo,2448383,70.032,48,-0.114,20.5,3.751
-54576,Patrick Fishburn,1408119,70.744,87,0.144,11.803,24.071
-54591,Ben Griffin,11724352,69.692,104,0.466,38.646,77.492
-54607,Danny Walker,1561918,71.447,69,-0.136,11.984,-9.953
-54628,Lee Hodges,1617203,70.479,78,0.465,3.493,36.992
-55165,Noah Goodwin,796403,71.132,71,-0.164,4.365,-9.765
-55182,Tom Kim,1496889,71.207,86,0.152,-7.596,10.715
-55623,Kaito Onishi,145336,72.222,60,-0.378,3.072,-49.176
-55708,Hayden Buckley,379692,71.953,58,-0.127,-21.02,-12.7
-55789,Taylor Montgomery,824353,70.934,66,-0.236,47.67,-28.717
-55893,Sam Stevens,4392752,70.569,108,-0.25,5.806,22.875
-56630,Akshay Bhatia,4882187,70.558,87,0.575,21.905,28.501
-56762,Will Gordon,808904,71.643,62,-0.069,-19.011,-10.812
-56781,Isaiah Salinda,1363322,71.434,73,-0.133,-35.728,16.302
-57123,Steven Fisk,1804525,70.745,81,0.202,-29.673,49.885
-57362,Austin Eckroat,1675705,71.402,86,0.252,-3.488,5.047
-57364,Michael Thorbjornsen,2286658,70.413,83,0.123,-5.892,31.527
-57366,Cameron Young,8789813,70.51,87,-0.124,52.018,12.977
-57586,Jesper Svensson,1292826,70.587,89,-0.127,-4.229,38.81
-57900,Chandler Phillips,1518764,71.214,79,-0.064,-0.973,-11.858
-57975,Harry Hall,4309601,69.764,94,-0.017,73.979,24.991
-58168,Davis Thompson,2439587,70.909,90,0.087,-24.03,55.676
-58605,Quade Cummins,556303,71.415,80,-0.345,14.495,-30.901
-58619,Kevin Velo,290109,72.095,65,-0.291,-24.978,-18.532
-58933,Will Chandler,567658,72.373,75,-0.916,-14.479,-59.016
-59018,Ryan Gerard,3872916,70.517,98,0.457,-27.072,59.083
-59095,Chris Gotterup,4844784,70.151,91,-0.013,0.277,41.827
-59141,Matt McCarty,2308452,70.505,85,-0.055,31.33,6.386
-59143,Mac Meissner,1762863,70.719,84,0.34,-2.275,32.086
-59160,John Pak,622055,71.499,75,0.213,-31.522,-4.865
-59440,Ricky Castillo,1444455,70.672,80,0.06,-8.691,36.805
-59836,Pierceson Coody,1171494,70.415,52,0.058,-4.296,28.588
-59866,Nick Dunlap,1170325,72.351,74,0.131,7.378,-83.849
-60004,Jacob Bridgeman,4437269,70.645,94,-0.111,33.337,-8.691
-60019,Jackson Suber,1254486,71.161,75,0.27,2.114,-0.701
-60067,Joe Highsmith,2820859,71.729,82,-0.362,-8.736,-40.323
-60882,Thomas Rosenmueller,556197,71.144,77,0.406,-34.812,21.346
-63121,William Mouw,1597314,70.785,73,-0.257,9.332,-8.744
-63343,Aldrich Potgieter,3038146,71.151,55,-0.137,5.114,2.87
-64693,Matthew Riedel,287732,72.1,66,-0.308,-4.533,-42.208
-66743,Luke Clanton,251429,71.072,58,0.243,-13.452,16.052
+
+
+
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8">
+
+    <title>JupyterHub-UCSD</title>
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="ORGANIZATION" content="University of California, San Diego">
+    <meta name="SITE" content="Data Science/Machine Learning Platform">
+    <meta name="PAGETITLE" content="Data Science/Machine Learning Platform">
+    <meta name="DESCRIPTION" content="UC San Diego's Data Science/Machine Learning Platform (DSMLP) provides undergraduate and graduate students with access to research-class CPU/GPU resources for coursework, formal independent study, and student projects.">
+
+   
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="/hub/static/custom/base.css?v=f090c725d711304ed8b4b5a4ed43f794572b95e75ac70ff203116465d0f232118e7f419afbbd5cedbd9942bba812701c48050fbd46ae1011353d42ce77b438c8" type="text/css">
+    
+    
+    <link rel="icon" href="/hub/static/favicon.ico?v=fde5757cd3892b979919d3b1faa88a410f28829feb5ba22b6cf069f2c6c98675fceef90f932e49b510e74d65c681d5846b943e7f7cc1b41867422f0481085c1f" type="image/x-icon">
+    
+
+    <script src="/hub/static/components/requirejs/require.js?v=bd1aa102bdb0b27fbf712b32cfcd29b016c272acf3d864ee8469376eaddd032cadcf827ff17c05a8c8e20061418fe58cf79947049f5c0dff3b4f73fcc8cad8ec" type="text/javascript" charset="utf-8"></script>
+    <script src="/hub/static/components/jquery/dist/jquery.min.js?v=69528a4518bf43f615fb89a3a0a06c138c771fe0647a0a0cfde9b8e8d3650aa3539946000e305b78d79f371615ee0894a74571202b6a76b6ea53b89569e64d5c" type="text/javascript" charset="utf-8"></script>
+    <script src="https://use.fontawesome.com/f25646ef91.js"></script>
+    <script src="/hub/static/components/bootstrap/dist/js/bootstrap.min.js?v=a014e9acc78d10a0a7a9fbaa29deac6ef17398542d9574b77b40bf446155d210fa43384757e3837da41b025998ebfab4b9b6f094033f9c226392b800df068bce" type="text/javascript" charset="utf-8"></script>
+    <script src="/hub/static/custom/page.js?v=d67b5b2ae80bba4716fefa2a72ad1151db232f8c6a9ad53d9189ecd0e48f569152c297c09a1d967d83decdb956f801fe6d5cdea0df0e41a00ec25f424f517af8?version=12"  type="text/javascript" charset="utf-8"></script>
+    <script src="/hub/static/custom/spawn.js?v=380d70496626d09f2fab40063d151cf21dc4d09f71bcb681007141e187e2c08a5ef95864ce26bdd2e82047864b38648958bb176682cddc610d9413a3ee6b1986?version=12"  type="text/javascript" charset="utf-8"></script>
+
+    <script>
+      require.config({
+          
+          urlArgs: "v=20260504220357",
+          
+          baseUrl: '/hub/static/js',
+          paths: {
+            components: '../components',
+            jquery: '../components/jquery/dist/jquery.min',
+            bootstrap: '../components/bootstrap/dist/js/bootstrap.min',
+            moment: "../components/moment/moment",
+          },
+          shim: {
+            bootstrap: {
+              deps: ["jquery"],
+              exports: "bootstrap"
+            },
+          }
+      });
+    </script>
+
+    <script type="text/javascript">
+      window.jhdata = {
+        base_url: "/hub/",
+        prefix: "/",
+        
+        
+        admin_access: false,
+        
+        
+        options_form: false,
+        
+      }
+    </script>
+
+    
+    
+
+</head>
+
+<body>
+<noscript>
+  <div id='noscript'>
+    JupyterHub requires JavaScript.<br>
+    Please enable it to proceed.
+  </div>
+</noscript>
+
+  <!--  This is for the banner   
+  
+    <div id="outage-banner"><style>#outage-banner div > p > a { text-decoration: underline; } .alert-banner { margin-bottom: 0px !important; } .alert-warning-banner { background-color: #f2dede; color: #a94442 !important; border-color: #a94442; border-radius: 0; } .alert-warning-banner a { color: #000 !important; border-color: #000 !important; } a.alert-link:hover { text-decoration: none; } #alertType {font-size: 1.5em;} .alert-banner .text-link { border-color: #000 !important; border-bottom: 1px solid #000; font-size: 16px; } .no-hero { margin: 18.5em 0 3em; } .row.spacer { margin-top: 95px; } @media only screen and (max-width: 990px) { .row.spacer { margin-top: 190px; } } @media only screen and (max-width: 768px) { #outage-banner { font-size: 13px; line-height: 1.4; } .alert-banner .text-link { font-size: 13px; } .layout-title { position: relative; } }</style><div style="display: block;" class="alert-banner alert-warning-banner text-center" role="alert-banner"> <div class="container no-gutter"> <div class="row"> <div id="alertType" class="col-xs-12 col-md-4 col-lg-3"><p></p> <strong><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> Planned Maintenance </strong> </div> <div class="col-xs-12 col-md-7 col-lg-8"> <p></p><p>New users will not be able to login for approximately 30 min on <br> Tuesday Feb 16, 2021 7:30 AM - 8:00 AM</p><p></p></div></div> </div> </div></div>
+  
+-->
+  
+  <header class="layout-header">
+    <section class="layout-title">
+        <div class="layout-container container">
+          <a href="/hub/" class="title-header title-header-large">Datahub & Research Cluster <span style="font-size: large;">Powered by DSMLP</span></a>
+          <a href="/hub/" class="title-header title-header-short">DSMLP</a>
+            <a href="https://www.ucsd.edu" class="title-logo">UC San Diego</a>
+        </div>
+    </section>
+  </header>
+ 
+
+
+
+<nav class="navbar navbar-main navbar-static-top">
+  <div class="container">
+    <div class="navbar-header">
+      <div class="col-sm-4 pull-right visible-xs-block">
+        <img src="/hub/static/custom/ucsd-footer-logo-white.png" alt="" class="img-responsive header-logo">
+      </div>
+    </div>
+    <div id="navbar">
+      <ul class="nav navbar-nav" id="navbar-list">
+        <li class="nav-header-short"><a href="https://blink.ucsd.edu/sponsor/ITS/about/groups/academic-technology-services/index.html">ITS - ATS</a></li>
+        <li class="nav-header-large"><a href="https://blink.ucsd.edu/sponsor/ITS/about/groups/academic-technology-services/index.html">Information Technology Services - Academic Technology Services</a></li>
+        <li id="faqLink"><a target="_blank" href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0030470">FAQ</a></li>
+        <li id="helpOptions" class="dropdown">
+          <a class="dropdown-toggle" data-hover="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Help <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="mailto:datahub@ucsd.edu">Email: datahub@ucsd.edu</a></li>
+            <li><a href="https://support.ucsd.edu/services?id=kb_category&kb_category=368cc80fdb5c68d0d4781c79139619e2&kb_id=e343172edb3c1f40bd30f6e9af961996">Knowledge Base</a></li>
+          </ul>
+        </li>
+        <li id="sm-title-logo"><a href="https://www.ucsd.edu" class="title-logo">UC San Diego</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+
+
+        
+    
+
+
+<div class="modal fade" id="dsmlpNewsModal" tabindex="-1" role="dialog" aria-labelledby="dsmlpNewsModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <h3 class="modal-title" id="dsmlpNewsModalLabel">Spring 2025 Update</h3>
+	</div>
+        <div class="modal-body">
+        <p>We have updated our stable images for the quarter! There have been major upgrades to TensorFlow, PyTorch and CUDA. For more information view the link below:</p>
+	<p><a href="https://github.com/ucsd-ets/datahub-docker-stack/wiki/Spring-2025-Stable-Image-Updates">Our Spring 2025 Stable Image Changelog</a></p>
+	<p>If you would like to try out the new environments on <a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032269">dsmlp-login before courses begin</a>, here are the following image URLs:</p>
+        <ul>
+          <li>ghcr.io/ucsd-ets/datascience-notebook:2025.2-stable</li>
+          <li>ghcr.io/ucsd-ets/rstudio-notebook:2025.2-stable</li>
+          <li>ghcr.io/ucsd-ets/scipy-ml-notebook:2025.2-stable</li>
+        </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div id="stationary-banner"></div>
+
+
+
+
+
+
+
+  <div class="wrapper row" id="login_content">
+    <div class="col-xs-offset-2 col-xs-8 col-sm-offset-1 col-sm-4">
+      <h1 id="jupyterhub"><img src="/hub/static/custom/jupyterhub.png" alt="Jupyterhub"></h1>
+    </div>
+    <div class="col-sm-offset-2 col-sm-4 text-center">
+     <!-- <a id="login_button" alt="Log In" class="btn btn-lg btn-primary" href='/hub/saml_login/' role="button"> -->
+      <a id="login_button" alt="Log In" class="btn btn-lg btn-primary" href='/hub/saml_login?next=%2Fhub%2Fuser-redirect%2Flab%2Ftree%2FGroup-SP26-016%2Fdata%2F00-raw%2Fgolf_outcomes_controls.csv' role="button">
+        <span>Log In</span>
+        <p class="help"><i>Registered Users <br> "username@ucsd.edu"</i></p>
+      </a>
+    </div>
+  </div>
+
+
+
+<div id="main_content">
+  <div class="row whitebackground">
+
+    <!-- TITLE -->
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+      <h1>UC San Diego Datahub & Research Platform</h1>
+	<!-- Add a message on the login page -->
+
+      <div style="font-style: italic;">
+      If you are unable to log in: Please try opening a private/incognito window in your browser | <a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0030470">FAQ</a>
+      </div>
+     
+    <div id=maintenance>
+    </div>
+
+    </div>
+
+    <!--- padding wrapper --->
+    <div style="padding-left: 10%; padding-right: 10%;">
+    
+    <!--- Overview --->
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+
+
+      <h2>Overview</h2>
+      <p>
+        UC San Diego's Datahub & Research Cluster provide access to research-class CPU/GPU resources for coursework, formal independent study, and student projects.
+      </p>
+      <p>
+      Instructors may request Datahub/Research Cluster for their courses via a <a href="https://go.ucsd.edu/3V2b8Oz">SIC Course Request Form</a>, with students automatically receiving access 1-2 days prior to start of each term.  Access to Datahub is described in the <a href="https://blink.ucsd.edu/faculty/instruction/tech-guide/dsmlp/#Eligibility-&amp;-Requesting-Access"> ITS Instructional Technology Guides</a>.
+      </p>
+      <p>
+      More information about DSMLP and it's offerings are available at <a href="https://blink.ucsd.edu/faculty/instruction/tech-guide/dsmlp/index.html">blink.ucsd.edu.</a>
+      </p>
+      
+</div>
+
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+    <h2>General Resources</h2>
+      <ul>
+        <li><a href="https://datahub.ucsd.edu/hub/datasets">Datasets available on DSMLP</a></li>
+        <li><a href="https://datahub.ucsd.edu/hub/status">Datahub/DSMLP Cluster Status</a></li>
+      </ul>
+    </div>
+
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-4">
+      <h2>Student Resources</h2>
+           <ul>
+              <li><a href="https://go.ucsd.edu/2wc5gH0">Independent Study Access Request</a></li> 
+              <li><a href="https://datascience.ucsd.edu/academics/undergraduate//">Data Science Resources</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_category&kb_category=368cc80fdb5c68d0d4781c79139619e2&kb_id=e343172edb3c1f40bd30f6e9af961996">Datahub/DSMLP Knowledge Base</a></li>
+              <ul>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032269">Launching Containers from the Command Line</a></li>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032273">Configuring Your Container Launch</a></li>
+                  <li><a href="https://github.com/ucsd-ets/datahub-example-notebook">Building Your Own Custom Image</a></li>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032277">Transferring Files and Data</a></li>
+              </ul>
+          </ul>
+      </div>
+      <div class="col-xs-offset-2 col-xs-8 col-sm-offset-1 col-sm-4">
+        <h2>Instructor Resources</h2>
+          <ul>
+              <li><a href="https://go.ucsd.edu/3V2b8Oz">Request Datahub/DSMLP - Specialized Instructional Computing (SIC) Course Request</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0034559">Scope of Support & Guidelines for Usage</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0030588">Instructor Guidance for Datahub/DSMLP</a></li>
+              <li><a href="https://github.com/ucsd-ets">Educational Technology Services Instructional Github</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032344">Datahub Grading Tools</a></li>
+              <ul>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032773">nbgrader</a></li>
+              </ul>
+          </li>          
+       <ul>
+  </div>
+
+  </div>
+</div>
+
+<div class="row whitebackground">
+  <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+    <p class="help"> If you would like to acknowledge this service in any publications, please use the text below. </p>
+      <span id="serviceOwner">
+        The Data Science and Machine Learning Platform is operated by IT Services (ITS), with additional financial contributions from Cognitive Science and Jacobs School of Engineering
+      </span>
+  </div>
+</div>
+
+
+
+
+
+<div class="modal fade" id="error-dialog" tabindex="-1" role="dialog" aria-labelledby="error-label" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+        <h4 class="modal-title" id="error-label">Error</h4>
+      </div>
+      <div class="modal-body">
+        
+  <div class="ajax-error">
+    The error
+  </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary" data-dismiss="modal" data-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    <div id="footer">
+        
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-8">
+                <p>
+                    <span>UC San Diego 9500 Gilman Dr. La Jolla, CA 92093 (858) 534-2230</span>
+                    <br>
+                    <span>
+                        Copyright © <span class="footer-copyright-year">2019</span> Regents of the University of California.
+                        All rights reserved.
+                    </span>
+                </p>
+                <ul class="footer-links">
+                    <li><a href="https://www.ucsd.edu/_about/legal/index.html">Terms &amp; Conditions</a></li>
+                    <li><a href="https://ucsdservicedesk.service-now.com/its?id=sc_category">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-4">
+                <img src="/hub/static/custom/ucsd-footer-logo-white.png" alt="" class="img-responsive footer-logo">
+            </div>
+        </div>
+    </div>
+</footer>    
+        
+    </div>
+
+
+
+  <script type="text/javascript">
+    let helpOptions = document.getElementById("helpOptions");
+
+    helpOptions.addEventListener("onmouseover", () => {
+      helpOptions.classList.add("open");
+    });
+
+    helpOptions.addEventListener("onemouseout", () => {
+      helpOptions.classList.remove("open");
+    });
+  </script>
+
+<script>
+if (window.location.protocol === "http:") {
+  // unhide http warning
+  var warning = document.getElementById('insecure-login-warning');
+  warning.className = warning.className.replace(/\bhidden\b/, '');
+
+
+}
+
+// for maintenance message
+const expirationDate = new Date('2026-05-11T23:59:59'); // set your desired expiration date
+
+const message = "We performed a database upgrade at 7:15AM and concluded it at 7:30AM. It was successful with no unexpected outages. Users should be able to run pods again."
+
+//const message = "On Monday, May 11th from 7:15AM-8:00AM, we will be performing maintenance on DataHub's primary database. This shouldn't stop any running pods, but users will be unable to start notebooks until the upgrade is complete. Please contact the ITS Service Desk if you experience any issues outside of this window.";
+
+// Check if message is not empty and current date is before expiration
+if (message.trim() !== "" && new Date() < expirationDate) {
+    const maintenanceDiv = document.getElementById('maintenance');
+    if (maintenanceDiv) {
+        const p = document.createElement('p');
+        p.style.color = 'green';
+        p.textContent = message;
+        maintenanceDiv.appendChild(p);
+    }
+}
+
+</script>
+
+
+</body>
+
+</html>

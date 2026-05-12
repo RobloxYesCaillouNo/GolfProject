@@ -1,131 +1,370 @@
-PLAYER_ID,PLAYER,SG_OFF_TEE_AVG,DRIVING_DISTANCE_AVG,FAIRWAY_PERCENT
-22405,Justin Rose,-0.157,301.9,58.54
-23108,Matt Kuchar,-0.446,282.2,66.0
-24502,Adam Scott,0.276,304.9,58.33
-25493,Nick Taylor,-0.191,295.2,66.58
-25900,Lucas Glover,-0.183,292.3,68.36
-27064,Jhonattan Vegas,-0.123,309.0,54.24
-27644,Brian Harman,-0.321,294.6,63.32
-27649,Brandt Snedeker,-0.59,284.2,69.03
-28089,Jason Day,-0.06,300.3,61.06
-28237,Rory McIlroy,0.854,323.0,51.24
-28252,Seamus Power,-0.138,298.7,63.84
-29535,Brice Garnett,-0.473,291.2,69.39
-29725,Tony Finau,-0.444,304.9,56.94
-29936,Ryan Fox,0.319,308.7,52.28
-30911,Tommy Fleetwood,0.356,299.4,65.37
-30926,Chris Kirk,0.102,297.7,61.22
-31323,Gary Woodland,0.572,313.0,59.0
-31646,Emiliano Grillo,-0.126,300.3,68.47
-32070,Rafael Campos,-0.435,305.2,55.91
-32102,Rickie Fowler,0.236,305.3,63.69
-32757,Patton Kizzire,-1.017,298.5,60.71
-32839,Hideki Matsuyama,-0.285,300.2,58.5
-33141,Keegan Bradley,0.069,306.4,61.39
-33204,Shane Lowry,0.2,298.1,63.01
-33448,Justin Thomas,-0.015,305.3,53.32
-34021,Bud Cauley,0.039,301.4,61.24
-34046,Jordan Spieth,0.054,306.6,58.12
-34076,Joel Dahmen,0.214,298.4,71.21
-34098,Russell Henley,0.14,289.1,68.68
-34099,Harris English,0.369,304.3,61.76
-34256,Andrew Putnam,-0.434,280.5,71.77
-34466,Peter Malnati,-0.717,301.3,48.06
-35450,Patrick Cantlay,0.454,305.9,58.94
-35461,Beau Hossler,0.018,303.9,54.88
-35506,Mackenzie Hughes,-0.333,301.3,56.79
-35532,Tom Hoge,-0.676,296.3,60.54
-35658,Kris Ventura,0.348,310.8,62.69
-36326,David Lipsky,-0.446,293.6,65.32
-36699,Patrick Rodgers,-0.117,309.1,59.96
-36799,Stephan Jaeger,-0.103,306.3,54.68
-36801,Mark Hubbard,-0.27,300.7,62.15
-37275,Sam Ryder,-0.135,300.4,60.87
-37378,Min Woo Lee,0.575,313.8,55.52
-37455,Si Woo Kim,0.506,297.4,66.79
-38991,Alejandro Tosti,-0.004,314.2,56.15
-39324,J.J. Spaun,0.297,306.1,62.05
-39335,Kevin Roy,0.215,305.6,65.4
-39546,Keith Mitchell,0.617,314.2,60.36
-39971,Sungjae Im,0.065,296.9,68.01
-39975,Michael Kim,-0.504,299.7,58.93
-39977,Max Homa,0.02,300.8,60.49
-39997,Corey Conners,0.17,298.2,66.64
-40006,Erik van Rooyen,0.114,307.9,59.3
-40026,Daniel Berger,0.023,302.9,66.42
-40098,Matt Fitzpatrick,0.392,302.7,61.29
-40115,Adam Svensson,-0.196,295.7,65.97
-40162,Justin Lower,0.052,299.3,64.45
-40250,Taylor Pendrith,0.324,311.2,58.74
-45157,Cam Davis,-0.805,302.2,53.9
-45242,Kevin Yu,0.104,309.4,63.29
-45522,Christiaan Bezuidenhout,-0.278,290.0,65.46
-46046,Scottie Scheffler,0.659,308.3,63.04
-46340,Alex Smalley,0.144,306.2,63.96
-46414,Aaron Rai,0.025,289.6,73.85
-46442,Maverick McNealy,0.26,306.8,59.15
-46443,Brian Campbell,-0.861,278.4,66.77
-46717,Viktor Hovland,-0.162,303.3,63.13
-47347,Adam Schenk,-0.388,304.6,56.42
-47420,Jake Knapp,0.207,313.4,55.62
-47504,Sam Burns,0.218,307.5,60.2
-47591,Eric Cole,-0.863,297.7,57.88
-47917,Takumi Kanaya,0.032,292.1,74.07
-47983,Chad Ramey,-0.026,299.2,64.24
-47993,Denny McCarthy,-0.452,295.3,60.78
-47995,Davis Riley,-1.206,305.0,55.13
-48081,Xander Schauffele,0.489,311.9,55.58
-48117,Kurt Kitayama,0.269,318.0,57.75
-48153,Matthieu Pavon,0.013,299.1,62.83
-48867,Matti Schmid,-0.022,310.9,57.03
-48887,Matt Wallace,0.11,302.9,59.73
-49771,J.T. Poston,0.069,295.6,66.15
-49947,Taylor Moore,0.455,308.3,59.0
-49960,Sepp Straka,-0.005,297.9,65.66
-50525,Collin Morikawa,0.406,298.3,70.65
-51287,Ryo Hisatsune,0.334,297.5,62.05
-51349,Nico Echavarria,-0.296,294.7,64.49
-51634,Sahith Theegala,-0.217,301.3,57.05
-51696,Rico Hoey,0.286,307.7,67.69
-51766,Wyndham Clark,-0.111,311.7,55.49
-51894,Vince Whaley,-0.562,307.7,56.15
-51950,Max McGreevy,0.288,298.2,68.77
-51977,Max Greyserman,-0.473,308.6,55.82
-51997,Andrew Novak,-0.106,301.3,57.2
-52215,Robert MacIntyre,0.595,302.7,61.48
-52375,Doug Ghim,0.506,302.9,64.27
-52453,Nicolai Højgaard,0.398,318.8,53.19
-52513,Carson Young,0.172,294.8,67.25
-52666,Sami Valimaki,-0.379,295.9,62.39
-52686,Rasmus Højgaard,0.17,314.9,55.68
-52955,Ludvig Åberg,0.429,313.9,59.52
-54304,Karl Vilips,-0.415,308.5,56.61
-54421,Garrick Higgo,-0.054,312.9,58.14
-54576,Patrick Fishburn,-0.073,305.6,58.32
-54591,Ben Griffin,-0.178,305.1,60.03
-54607,Danny Walker,-0.503,307.4,55.94
-54628,Lee Hodges,0.266,299.7,64.95
-55182,Tom Kim,-0.116,299.3,60.0
-55893,Sam Stevens,0.349,305.5,59.65
-56630,Akshay Bhatia,-0.234,298.7,60.51
-57123,Steven Fisk,-0.142,311.0,60.94
-57362,Austin Eckroat,-0.108,300.3,66.12
-57364,Michael Thorbjornsen,0.164,317.8,64.16
-57366,Cameron Young,0.644,313.2,53.85
-57586,Jesper Svensson,0.374,318.6,56.67
-57900,Chandler Phillips,-0.118,297.2,61.33
-57975,Harry Hall,-0.232,303.6,58.05
-58168,Davis Thompson,0.295,304.7,64.13
-59018,Ryan Gerard,0.22,303.2,63.38
-59095,Chris Gotterup,0.522,316.7,55.75
-59141,Matt McCarty,-0.012,298.9,65.06
-59143,Mac Meissner,0.062,304.5,60.09
-59440,Ricky Castillo,0.118,311.0,60.63
-59836,Pierceson Coody,0.443,311.5,63.26
-59866,Nick Dunlap,-1.203,299.3,51.06
-60004,Jacob Bridgeman,0.045,302.2,60.6
-60019,Jackson Suber,-0.363,308.1,57.29
-60067,Joe Highsmith,-0.456,299.9,61.58
-63121,William Mouw,0.118,309.5,61.89
-63343,Aldrich Potgieter,0.669,325.0,55.63
-66743,Luke Clanton,-0.647,312.6,59.08
+
+
+
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8">
+
+    <title>JupyterHub-UCSD</title>
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="ORGANIZATION" content="University of California, San Diego">
+    <meta name="SITE" content="Data Science/Machine Learning Platform">
+    <meta name="PAGETITLE" content="Data Science/Machine Learning Platform">
+    <meta name="DESCRIPTION" content="UC San Diego's Data Science/Machine Learning Platform (DSMLP) provides undergraduate and graduate students with access to research-class CPU/GPU resources for coursework, formal independent study, and student projects.">
+
+   
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="/hub/static/custom/base.css?v=f090c725d711304ed8b4b5a4ed43f794572b95e75ac70ff203116465d0f232118e7f419afbbd5cedbd9942bba812701c48050fbd46ae1011353d42ce77b438c8" type="text/css">
+    
+    
+    <link rel="icon" href="/hub/static/favicon.ico?v=fde5757cd3892b979919d3b1faa88a410f28829feb5ba22b6cf069f2c6c98675fceef90f932e49b510e74d65c681d5846b943e7f7cc1b41867422f0481085c1f" type="image/x-icon">
+    
+
+    <script src="/hub/static/components/requirejs/require.js?v=bd1aa102bdb0b27fbf712b32cfcd29b016c272acf3d864ee8469376eaddd032cadcf827ff17c05a8c8e20061418fe58cf79947049f5c0dff3b4f73fcc8cad8ec" type="text/javascript" charset="utf-8"></script>
+    <script src="/hub/static/components/jquery/dist/jquery.min.js?v=69528a4518bf43f615fb89a3a0a06c138c771fe0647a0a0cfde9b8e8d3650aa3539946000e305b78d79f371615ee0894a74571202b6a76b6ea53b89569e64d5c" type="text/javascript" charset="utf-8"></script>
+    <script src="https://use.fontawesome.com/f25646ef91.js"></script>
+    <script src="/hub/static/components/bootstrap/dist/js/bootstrap.min.js?v=a014e9acc78d10a0a7a9fbaa29deac6ef17398542d9574b77b40bf446155d210fa43384757e3837da41b025998ebfab4b9b6f094033f9c226392b800df068bce" type="text/javascript" charset="utf-8"></script>
+    <script src="/hub/static/custom/page.js?v=d67b5b2ae80bba4716fefa2a72ad1151db232f8c6a9ad53d9189ecd0e48f569152c297c09a1d967d83decdb956f801fe6d5cdea0df0e41a00ec25f424f517af8?version=12"  type="text/javascript" charset="utf-8"></script>
+    <script src="/hub/static/custom/spawn.js?v=380d70496626d09f2fab40063d151cf21dc4d09f71bcb681007141e187e2c08a5ef95864ce26bdd2e82047864b38648958bb176682cddc610d9413a3ee6b1986?version=12"  type="text/javascript" charset="utf-8"></script>
+
+    <script>
+      require.config({
+          
+          urlArgs: "v=20260504220357",
+          
+          baseUrl: '/hub/static/js',
+          paths: {
+            components: '../components',
+            jquery: '../components/jquery/dist/jquery.min',
+            bootstrap: '../components/bootstrap/dist/js/bootstrap.min',
+            moment: "../components/moment/moment",
+          },
+          shim: {
+            bootstrap: {
+              deps: ["jquery"],
+              exports: "bootstrap"
+            },
+          }
+      });
+    </script>
+
+    <script type="text/javascript">
+      window.jhdata = {
+        base_url: "/hub/",
+        prefix: "/",
+        
+        
+        admin_access: false,
+        
+        
+        options_form: false,
+        
+      }
+    </script>
+
+    
+    
+
+</head>
+
+<body>
+<noscript>
+  <div id='noscript'>
+    JupyterHub requires JavaScript.<br>
+    Please enable it to proceed.
+  </div>
+</noscript>
+
+  <!--  This is for the banner   
+  
+    <div id="outage-banner"><style>#outage-banner div > p > a { text-decoration: underline; } .alert-banner { margin-bottom: 0px !important; } .alert-warning-banner { background-color: #f2dede; color: #a94442 !important; border-color: #a94442; border-radius: 0; } .alert-warning-banner a { color: #000 !important; border-color: #000 !important; } a.alert-link:hover { text-decoration: none; } #alertType {font-size: 1.5em;} .alert-banner .text-link { border-color: #000 !important; border-bottom: 1px solid #000; font-size: 16px; } .no-hero { margin: 18.5em 0 3em; } .row.spacer { margin-top: 95px; } @media only screen and (max-width: 990px) { .row.spacer { margin-top: 190px; } } @media only screen and (max-width: 768px) { #outage-banner { font-size: 13px; line-height: 1.4; } .alert-banner .text-link { font-size: 13px; } .layout-title { position: relative; } }</style><div style="display: block;" class="alert-banner alert-warning-banner text-center" role="alert-banner"> <div class="container no-gutter"> <div class="row"> <div id="alertType" class="col-xs-12 col-md-4 col-lg-3"><p></p> <strong><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> Planned Maintenance </strong> </div> <div class="col-xs-12 col-md-7 col-lg-8"> <p></p><p>New users will not be able to login for approximately 30 min on <br> Tuesday Feb 16, 2021 7:30 AM - 8:00 AM</p><p></p></div></div> </div> </div></div>
+  
+-->
+  
+  <header class="layout-header">
+    <section class="layout-title">
+        <div class="layout-container container">
+          <a href="/hub/" class="title-header title-header-large">Datahub & Research Cluster <span style="font-size: large;">Powered by DSMLP</span></a>
+          <a href="/hub/" class="title-header title-header-short">DSMLP</a>
+            <a href="https://www.ucsd.edu" class="title-logo">UC San Diego</a>
+        </div>
+    </section>
+  </header>
+ 
+
+
+
+<nav class="navbar navbar-main navbar-static-top">
+  <div class="container">
+    <div class="navbar-header">
+      <div class="col-sm-4 pull-right visible-xs-block">
+        <img src="/hub/static/custom/ucsd-footer-logo-white.png" alt="" class="img-responsive header-logo">
+      </div>
+    </div>
+    <div id="navbar">
+      <ul class="nav navbar-nav" id="navbar-list">
+        <li class="nav-header-short"><a href="https://blink.ucsd.edu/sponsor/ITS/about/groups/academic-technology-services/index.html">ITS - ATS</a></li>
+        <li class="nav-header-large"><a href="https://blink.ucsd.edu/sponsor/ITS/about/groups/academic-technology-services/index.html">Information Technology Services - Academic Technology Services</a></li>
+        <li id="faqLink"><a target="_blank" href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0030470">FAQ</a></li>
+        <li id="helpOptions" class="dropdown">
+          <a class="dropdown-toggle" data-hover="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Help <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="mailto:datahub@ucsd.edu">Email: datahub@ucsd.edu</a></li>
+            <li><a href="https://support.ucsd.edu/services?id=kb_category&kb_category=368cc80fdb5c68d0d4781c79139619e2&kb_id=e343172edb3c1f40bd30f6e9af961996">Knowledge Base</a></li>
+          </ul>
+        </li>
+        <li id="sm-title-logo"><a href="https://www.ucsd.edu" class="title-logo">UC San Diego</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+
+
+        
+    
+
+
+<div class="modal fade" id="dsmlpNewsModal" tabindex="-1" role="dialog" aria-labelledby="dsmlpNewsModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <h3 class="modal-title" id="dsmlpNewsModalLabel">Spring 2025 Update</h3>
+	</div>
+        <div class="modal-body">
+        <p>We have updated our stable images for the quarter! There have been major upgrades to TensorFlow, PyTorch and CUDA. For more information view the link below:</p>
+	<p><a href="https://github.com/ucsd-ets/datahub-docker-stack/wiki/Spring-2025-Stable-Image-Updates">Our Spring 2025 Stable Image Changelog</a></p>
+	<p>If you would like to try out the new environments on <a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032269">dsmlp-login before courses begin</a>, here are the following image URLs:</p>
+        <ul>
+          <li>ghcr.io/ucsd-ets/datascience-notebook:2025.2-stable</li>
+          <li>ghcr.io/ucsd-ets/rstudio-notebook:2025.2-stable</li>
+          <li>ghcr.io/ucsd-ets/scipy-ml-notebook:2025.2-stable</li>
+        </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div id="stationary-banner"></div>
+
+
+
+
+
+
+
+  <div class="wrapper row" id="login_content">
+    <div class="col-xs-offset-2 col-xs-8 col-sm-offset-1 col-sm-4">
+      <h1 id="jupyterhub"><img src="/hub/static/custom/jupyterhub.png" alt="Jupyterhub"></h1>
+    </div>
+    <div class="col-sm-offset-2 col-sm-4 text-center">
+     <!-- <a id="login_button" alt="Log In" class="btn btn-lg btn-primary" href='/hub/saml_login/' role="button"> -->
+      <a id="login_button" alt="Log In" class="btn btn-lg btn-primary" href='/hub/saml_login?next=%2Fhub%2Fuser-redirect%2Flab%2Ftree%2FGroup-SP26-016%2Fdata%2F00-raw%2Fgolf_cluster_features.csv' role="button">
+        <span>Log In</span>
+        <p class="help"><i>Registered Users <br> "username@ucsd.edu"</i></p>
+      </a>
+    </div>
+  </div>
+
+
+
+<div id="main_content">
+  <div class="row whitebackground">
+
+    <!-- TITLE -->
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+      <h1>UC San Diego Datahub & Research Platform</h1>
+	<!-- Add a message on the login page -->
+
+      <div style="font-style: italic;">
+      If you are unable to log in: Please try opening a private/incognito window in your browser | <a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0030470">FAQ</a>
+      </div>
+     
+    <div id=maintenance>
+    </div>
+
+    </div>
+
+    <!--- padding wrapper --->
+    <div style="padding-left: 10%; padding-right: 10%;">
+    
+    <!--- Overview --->
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+
+
+      <h2>Overview</h2>
+      <p>
+        UC San Diego's Datahub & Research Cluster provide access to research-class CPU/GPU resources for coursework, formal independent study, and student projects.
+      </p>
+      <p>
+      Instructors may request Datahub/Research Cluster for their courses via a <a href="https://go.ucsd.edu/3V2b8Oz">SIC Course Request Form</a>, with students automatically receiving access 1-2 days prior to start of each term.  Access to Datahub is described in the <a href="https://blink.ucsd.edu/faculty/instruction/tech-guide/dsmlp/#Eligibility-&amp;-Requesting-Access"> ITS Instructional Technology Guides</a>.
+      </p>
+      <p>
+      More information about DSMLP and it's offerings are available at <a href="https://blink.ucsd.edu/faculty/instruction/tech-guide/dsmlp/index.html">blink.ucsd.edu.</a>
+      </p>
+      
+</div>
+
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+    <h2>General Resources</h2>
+      <ul>
+        <li><a href="https://datahub.ucsd.edu/hub/datasets">Datasets available on DSMLP</a></li>
+        <li><a href="https://datahub.ucsd.edu/hub/status">Datahub/DSMLP Cluster Status</a></li>
+      </ul>
+    </div>
+
+    <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-4">
+      <h2>Student Resources</h2>
+           <ul>
+              <li><a href="https://go.ucsd.edu/2wc5gH0">Independent Study Access Request</a></li> 
+              <li><a href="https://datascience.ucsd.edu/academics/undergraduate//">Data Science Resources</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_category&kb_category=368cc80fdb5c68d0d4781c79139619e2&kb_id=e343172edb3c1f40bd30f6e9af961996">Datahub/DSMLP Knowledge Base</a></li>
+              <ul>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032269">Launching Containers from the Command Line</a></li>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032273">Configuring Your Container Launch</a></li>
+                  <li><a href="https://github.com/ucsd-ets/datahub-example-notebook">Building Your Own Custom Image</a></li>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032277">Transferring Files and Data</a></li>
+              </ul>
+          </ul>
+      </div>
+      <div class="col-xs-offset-2 col-xs-8 col-sm-offset-1 col-sm-4">
+        <h2>Instructor Resources</h2>
+          <ul>
+              <li><a href="https://go.ucsd.edu/3V2b8Oz">Request Datahub/DSMLP - Specialized Instructional Computing (SIC) Course Request</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0034559">Scope of Support & Guidelines for Usage</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0030588">Instructor Guidance for Datahub/DSMLP</a></li>
+              <li><a href="https://github.com/ucsd-ets">Educational Technology Services Instructional Github</a></li>
+              <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032344">Datahub Grading Tools</a></li>
+              <ul>
+                  <li><a href="https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0032773">nbgrader</a></li>
+              </ul>
+          </li>          
+       <ul>
+  </div>
+
+  </div>
+</div>
+
+<div class="row whitebackground">
+  <div class="col-xs-offset-1 col-xs-10 col-sm-offset-2 col-sm-8">
+    <p class="help"> If you would like to acknowledge this service in any publications, please use the text below. </p>
+      <span id="serviceOwner">
+        The Data Science and Machine Learning Platform is operated by IT Services (ITS), with additional financial contributions from Cognitive Science and Jacobs School of Engineering
+      </span>
+  </div>
+</div>
+
+
+
+
+
+<div class="modal fade" id="error-dialog" tabindex="-1" role="dialog" aria-labelledby="error-label" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+        <h4 class="modal-title" id="error-label">Error</h4>
+      </div>
+      <div class="modal-body">
+        
+  <div class="ajax-error">
+    The error
+  </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary" data-dismiss="modal" data-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    <div id="footer">
+        
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-8">
+                <p>
+                    <span>UC San Diego 9500 Gilman Dr. La Jolla, CA 92093 (858) 534-2230</span>
+                    <br>
+                    <span>
+                        Copyright © <span class="footer-copyright-year">2019</span> Regents of the University of California.
+                        All rights reserved.
+                    </span>
+                </p>
+                <ul class="footer-links">
+                    <li><a href="https://www.ucsd.edu/_about/legal/index.html">Terms &amp; Conditions</a></li>
+                    <li><a href="https://ucsdservicedesk.service-now.com/its?id=sc_category">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-4">
+                <img src="/hub/static/custom/ucsd-footer-logo-white.png" alt="" class="img-responsive footer-logo">
+            </div>
+        </div>
+    </div>
+</footer>    
+        
+    </div>
+
+
+
+  <script type="text/javascript">
+    let helpOptions = document.getElementById("helpOptions");
+
+    helpOptions.addEventListener("onmouseover", () => {
+      helpOptions.classList.add("open");
+    });
+
+    helpOptions.addEventListener("onemouseout", () => {
+      helpOptions.classList.remove("open");
+    });
+  </script>
+
+<script>
+if (window.location.protocol === "http:") {
+  // unhide http warning
+  var warning = document.getElementById('insecure-login-warning');
+  warning.className = warning.className.replace(/\bhidden\b/, '');
+
+
+}
+
+// for maintenance message
+const expirationDate = new Date('2026-05-11T23:59:59'); // set your desired expiration date
+
+const message = "We performed a database upgrade at 7:15AM and concluded it at 7:30AM. It was successful with no unexpected outages. Users should be able to run pods again."
+
+//const message = "On Monday, May 11th from 7:15AM-8:00AM, we will be performing maintenance on DataHub's primary database. This shouldn't stop any running pods, but users will be unable to start notebooks until the upgrade is complete. Please contact the ITS Service Desk if you experience any issues outside of this window.";
+
+// Check if message is not empty and current date is before expiration
+if (message.trim() !== "" && new Date() < expirationDate) {
+    const maintenanceDiv = document.getElementById('maintenance');
+    if (maintenanceDiv) {
+        const p = document.createElement('p');
+        p.style.color = 'green';
+        p.textContent = message;
+        maintenanceDiv.appendChild(p);
+    }
+}
+
+</script>
+
+
+</body>
+
+</html>

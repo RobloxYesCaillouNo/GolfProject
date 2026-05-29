@@ -92,6 +92,6 @@ Open and run **`03-FinalProject.ipynb`** top to bottom. All cells are self-conta
 |---|---|
 | Aryen Palkar | Conceptualization, Software, Formal Analysis |
 | Prithvi Kochhar | Data Curation, Software |
-| Ash | Visualization, Writing — Original Draft |
+| Ashutosh Madhu | Visualization, Writing — Original Draft |
 | Siqi Hou | Investigation, Formal Analysis |
-| Jason Fleischer | Project Administration, Writing — Review & Editing |
+| Jayden Kudo | Project Administration, Writing — Review & Editing |

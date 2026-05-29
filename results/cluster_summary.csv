@@ -1,0 +1,6 @@
+,drive_dist,drive_dist,drive_dist,drive_acc,drive_acc,drive_acc,sg_ott,sg_ott,sg_ott,score_avg,score_avg,score_avg,log_earnings,log_earnings,log_earnings,earnings,earnings,earnings
+,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+archetype,,,,,,,,,,,,,,,,,,
+Accuracy-Dominant,288.289,6.342,749,65.611,3.189,749,0.027,0.241,749,70.935,0.57,749,13.899,0.854,749,1522075.266,1341905.121,749
+Balanced,293.523,6.631,517,56.759,3.402,517,-0.317,0.31,517,71.373,0.705,517,13.469,0.942,517,1071527.528,1133525.277,517
+Distance-Dominant,304.703,5.928,616,58.792,3.664,616,0.349,0.249,616,70.583,0.714,616,14.451,0.89,616,2707091.95,2434686.26,616

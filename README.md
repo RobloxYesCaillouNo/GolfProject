@@ -1,17 +1,97 @@
-This is your group repo for your final project for COGS108.
+# PGA Tour Driving Archetypes and Player Performance Outcomes
 
-This repository is private, and is only visible to the course instructors and your group mates; it is not visible to anyone else.
+**COGS 108 — Group SP26-016 | UC San Diego**
 
-Template notebooks for each component are provided. The numbers on the notebook filenames provides the order things are due.  See the syllabus for the due dates in your quarter.
+## Project Overview
 
-You will be graded based solely on the numbered Jupyter notebooks in this repository.  You will recieve your grade and feedback on how to improve via GitHub Issues on this repository. 
+This project investigates whether PGA Tour players can be meaningfully clustered into distinct driving-style archetypes based on Strokes Gained: Off-the-Tee (SG: OTT), driving distance, and driving accuracy. It then tests whether those archetypes differ significantly in scoring average and season earnings.
 
-We have created a suggested organization for your repo, including directory structures for storing `./data`, `./results`, and for creating `./modules` that your notebooks can import. 
+Using 10 seasons of PGA Tour data (2013–14 through 2022–23), we apply k-means clustering (k = 3) to identify three player groups:
 
-Its worth noting that `./data` is for storing local copies of the data, but by default this repo is configured to **not** allow you to store common datafiles in GitHub.  This is because GitHub has low limits on maximum file and repo size.  So instead you would download your data direct from its original provider or from your personal cloud storage. There are scripts inside some of the notebooks to download data from any URL to `./data`.  If you wish to remove this limitation and store small data files directly in your GitHub you should edit your `.gitignore` file.
+| Archetype | Description |
+|---|---|
+| **Distance-Dominant** | Long hitters, highest SG: OTT, best scoring and earnings |
+| **Accuracy-Dominant** | Shorter but straighter, middle-tier performance |
+| **Balanced** | Neither long nor accurate — lowest SG: OTT and worst outcomes |
 
-But this is *your* repo. You are free to manage the repo as you see fit, edit this README, add data files anywhere you want, etc. So long as there are the four numbered Jupyter notebooks in place on the due dates with the required information, the rest is up to you. 
+One-way ANOVA and Tukey HSD post-hoc tests confirm statistically significant differences in scoring average (p < 0.001) and log-transformed earnings (p < 0.001) across archetypes.
 
-At the final project date there is an option to make your final project visible to others.  If you choose this option your repo will become publicly visible. 
+## Repository Structure
 
-Also, you are encouraged to share this project after the course and to add it to your portfolio. If your repo is public you may fork it. If it is private you may follow [these instructions](https://docs.google.com/document/d/1_PP-vlsyWjNegGGsmeDB5B-ltjYW1Db14q9dx3HM9e4/edit?usp=sharing)
+```
+.
+├── 00-ProjectProposal.ipynb      # Initial proposal
+├── 01-DataCheckpoint.ipynb       # Data wrangling checkpoint
+├── 02-EDACheckpoint.ipynb        # EDA checkpoint
+├── 03-FinalProject.ipynb         # Final analysis (primary deliverable)
+├── prep_data.py                  # Raw-data stacking pipeline
+├── requirements.txt              # Python dependencies
+├── modules/
+│   ├── __init__.py
+│   ├── get_data.py               # Download helper for raw CSVs
+│   ├── clean_data.py             # Cleaning and merging pipeline
+│   ├── viz_utils.py              # Reusable plot functions
+│   └── stats_utils.py            # Clustering and ANOVA helpers
+├── data/
+│   ├── 00-raw/                   # Immutable raw CSVs (one file per stat per season)
+│   ├── 01-interim/               # Intermediate wrangling outputs
+│   └── 02-processed/
+│       ├── pga_tour_cleaned.csv  # Final analysis dataset
+│       └── pga_clusters.csv      # Dataset with archetype labels appended
+└── results/
+    └── cluster_summary.csv       # Mean cluster profiles
+```
+
+## Data
+
+| Column | Description |
+|---|---|
+| `player_id` | PGA Tour player ID |
+| `player_name` | Player full name |
+| `season` | Season label, e.g. `2022-23` |
+| `sg_ott` | Strokes Gained: Off-the-Tee (strokes vs. field avg) |
+| `drive_dist` | Average driving distance (yards) |
+| `drive_acc` | Driving accuracy (% of fairways hit) |
+| `score_avg` | Scoring average (adjusted) |
+| `earnings` | Season earnings (USD) |
+| `sg_total` | Strokes Gained: Total |
+| `gir_pct` | Greens in Regulation percentage |
+| `log_earnings` | Natural-log of earnings (derived column) |
+
+Source: PGA Tour official statistics (ShotLink / DataGolf), 2013-14 to 2022-23. Minimum 20 measured rounds per season applied as a quality filter.
+
+## Setup
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/COGS108/Group-SP26-016.git
+cd Group-SP26-016
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Launch JupyterLab
+jupyter lab
+```
+
+The processed data files are committed to `data/02-processed/`, so no additional download step is required to run the final notebook.
+
+## Running the Analysis
+
+Open and run **`03-FinalProject.ipynb`** top to bottom. All cells are self-contained given the processed CSV. Key outputs:
+
+- Elbow and silhouette plots (k-selection)
+- Cluster scatter plots colored by archetype
+- OLS regression summary (R² ≈ 0.71)
+- ANOVA F-statistics and Tukey HSD tables
+- `data/02-processed/pga_clusters.csv` (written by the notebook)
+
+## Authors
+
+| Name | Role |
+|---|---|
+| Aryen Palkar | Conceptualization, Software, Formal Analysis |
+| Prithvi Kochhar | Data Curation, Software |
+| Ash | Visualization, Writing — Original Draft |
+| Siqi Hou | Investigation, Formal Analysis |
+| Jason Fleischer | Project Administration, Writing — Review & Editing |

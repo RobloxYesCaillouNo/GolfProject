@@ -1,39 +1,74 @@
-# Data directories
+# Data Directory
 
-Don't ever edit your raw data. Especially not manually. And especially not in Excel.
+> **Golden rule:** never edit raw data. The pipeline is `00-raw → 01-interim → 02-processed`.
 
-The most important features of a quality data analysis are correctness and reproducibility —a nyone should be able to re-run your analysis using only your code and raw data and produce the same final products.
+## Directory layout
 
-These directories are setup for this desire.
+| Path | Contents |
+|---|---|
+| `00-raw/` | Immutable stacked CSVs, one per stat category, produced by `prep_data.py` |
+| `01-interim/` | Intermediate merge outputs (currently unused — all merging done in one pass) |
+| `02-processed/` | Final analysis-ready files loaded by the notebooks |
 
-- Raw data is kept in a cloud service or other server and downloaded via the script `../modules/get_data.sh`
-- When you clone this repo, the first thing you need to do is run the get_data script!
-- You never manipulate the raw files in `00-raw/`
-- Any pre-processing or wrangling of the data is done by scripts or programs you write; they load content from `00-raw/` and write outputs into `01-interim/` or `02-processed/`
-- Data may be pre-processed and wrangled in steps.  Anything other than the final product is stored in (and later reloaded from) `01-interim/`. Final products of pre-processing/wrangling go in `02-processed`
-- Analysis and modeling steps will load the data only from `02-processed`
+## Raw files (`00-raw/`)
 
-## Opinions and suggestions
+Each file covers seasons **2013-14 through 2022-23** and has the
+same three base columns plus the stat-specific value column.
 
-Raw data must be treated as immutable — it's okay to read and copy raw data to manipulate it into new outputs, but never okay to change it in place. 
+| File | Stat | Value column |
+|---|---|---|
+| `pga_sg_ott_stacked.csv` | Strokes Gained: Off-the-Tee | `sg_ott` (strokes vs. field) |
+| `pga_drive_dist_stacked.csv` | Driving Distance | `drive_dist` (yards) |
+| `pga_drive_acc_stacked.csv` | Driving Accuracy | `drive_acc` (% fairways hit) |
+| `pga_score_avg_stacked.csv` | Scoring Average | `score_avg` (adjusted avg) |
+| `pga_earnings_stacked.csv` | Season Earnings | `earnings` (USD) |
+| `pga_sg_total_stacked.csv` | Strokes Gained: Total | `sg_total` (strokes vs. field) |
+| `pga_gir_stacked.csv` | Greens in Regulation | `gir_pct` (%) |
+| `pga_fedex_pts_stacked.csv` | FedEx Cup | `fedex_rank` (points or rank) |
 
-Some dos and don'ts: 
+Base columns in every file: `PLAYER_ID`, `PLAYER`, `season` (e.g. `2022-23`).
 
-- ✅ Do write code that moves the raw data through a pipeline to your final analysis.
-- ✅ Do serialize or cache the intermediate outputs of long-running steps.
-- ✅ Do make it possible (and ideally, documented and automated) for anyone to reproduce your final data products with only the code in {{ cookiecutter.module_name }} and the data in data/raw/ (and data/external/).
-- ⛔ Don't ever edit your raw data, especially not manually, and especially not in Excel. This includes changing file formats or fixing errors that might break a tool that's trying to read your data file.
-- ⛔ Don't overwrite your raw data with a newly processed or cleaned version.
-- ⛔ Don't save multiple versions of the raw data.
+## Processed files (`02-processed/`)
 
-Data should (mostly) not be kept in source control. A consequence of treating data as immutable is that data doesn't need source control in the same way that code does. Therefore, by default, the data/ folder is included in the .gitignore file. If you have a small amount of data that rarely changes, you may want to include the data in the repository. GitHub currently warns you if files are over 50MB and rejects any files over 100MB.
+### `pga_tour_cleaned.csv`
 
-If you have larger amounts of data, consider storing and syncing with a cloud service like Amazon S3, Azure Blob Storage, or Google Cloud Storage. We've had a good experience with Amazon S3, if you're not tied to any particular cloud provider. Syncing tools can help you manage the data. Some examples:
+1,882 player-season records after inner-merging all stats and applying
+a 20-round minimum filter.
 
-- Amazon S3: awscli, s3cmd, s5cmd, geesefs
-- Azure Blob Storage: azcopy
-- Google Cloud Platform: gcloud
-- Supports multiple clouds: cloudpathlib, fsspec
+| Column | Type | Description |
+|---|---|---|
+| `player_id` | int | PGA Tour numeric player identifier |
+| `player_name` | str | Full player name |
+| `season` | str | Season label, e.g. `2022-23` |
+| `sg_ott` | float | Strokes Gained: Off-the-Tee (+ = better than field avg) |
+| `drive_dist` | float | Average driving distance (yards) |
+| `drive_acc` | float | Driving accuracy — % of fairways hit |
+| `score_avg` | float | Adjusted scoring average (lower is better) |
+| `earnings` | float | Season prize money (USD) |
+| `sg_total` | float | Strokes Gained: Total |
+| `gir_pct` | float | Greens in Regulation percentage |
+| `measured_rounds` | int | Number of measured rounds (from ShotLink) |
+| `total_rounds` | int | Total rounds played that season |
+| `log_earnings` | float | `log1p(earnings)` — derived, used to reduce right skew |
 
-There is also the Git Large File Storage (LFS) extension which lets you track large files in git but stores the files on a separate server. GitHub provides some storage compatible with Git LFS.
+### `pga_clusters.csv`
 
+Same rows as `pga_tour_cleaned.csv` with two additional columns:
+
+| Column | Type | Description |
+|---|---|---|
+| `cluster` | int | Raw k-means cluster label (0, 1, or 2) |
+| `archetype` | str | Human-readable label: `Distance-Dominant`, `Accuracy-Dominant`, or `Balanced` |
+
+## Reproducing the data
+
+```bash
+# 1. Stack raw season files (requires original per-season CSVs)
+python prep_data.py --source ~/Downloads/golf_data --out data/00-raw
+
+# 2. Merge and clean
+python modules/clean_data.py --raw-dir data/00-raw --out-dir data/02-processed
+
+# 3. Cluster assignments are written by 03-FinalProject.ipynb cell 28
+jupyter lab 03-FinalProject.ipynb
+```

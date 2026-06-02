@@ -95,3 +95,5 @@ Open and run **`03-FinalProject.ipynb`** top to bottom. All cells are self-conta
 | Ashutosh Madhu | Visualization, Writing — Original Draft |
 | Siqi Hou | Investigation, Formal Analysis |
 | Jayden Kudo | Project Administration, Writing — Review & Editing |
+| **Please note: All members contributed to each aspect of the project in some way** |
+

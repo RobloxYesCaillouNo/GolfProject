@@ -97,3 +97,7 @@ Open and run **`03-FinalProject.ipynb`** top to bottom. All cells are self-conta
 | Jayden Kudo | Project Administration, Writing — Review & Editing |
 | **Please note: All members contributed to each aspect of the project in some way** |
 
+## AI NOTE
+
+A portion of the code and most of the README was generated using Claude AI. All code and information has been revised by the authors.
+

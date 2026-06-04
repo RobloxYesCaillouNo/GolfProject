@@ -91,10 +91,10 @@ Open and run **`03-FinalProject.ipynb`** top to bottom. All cells are self-conta
 | Name | Role |
 |---|---|
 | Aryen Palkar | Conceptualization, Software, Formal Analysis |
-| Prithvi Kochhar | Data Curation, Software |
-| Ashutosh Madhu | Visualization, Writing — Original Draft |
+| Prithvi Kochhar | Project Administration, Data Curation, Software |
+| Ashutosh Madhu | Project Administration, Visualization, Writing — Original Draft |
 | Siqi Hou | Investigation, Formal Analysis |
-| Jayden Kudo | Project Administration, Writing — Review & Editing |
+| Jayden Kudo | Project Administration, Data Curation, Writing — Original draft, Review & Editing |
 | **Please note: All members contributed to each aspect of the project in some way** |
 
 ## AI NOTE
